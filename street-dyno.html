@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Mit CanDisp Street Dyno Beschleunigungsläufe aufzeichnen, Leistung und Drehmoment auswerten und gespeicherte Läufe vergleichen.">
-    <title>Street Dyno – Leistung und Drehmoment | CanDisp</title>
+    <meta name="description" content="CanDisp Street Dyno: Leistungsmessung ohne Rollenprüfstand. Mit der Road-Dyno-Funktion Leistung und Drehmoment aus Beschleunigung berechnen und Tuning vergleichen.">
+    <title>Street Dyno – Leistungsmessung ohne Prüfstand | CanDisp</title>
     <link rel="canonical" href="https://candisp.de/street-dyno.html">
     <link rel="alternate" hreflang="de" href="https://candisp.de/street-dyno.html">
     <link rel="alternate" hreflang="en" href="https://candisp.de/en/street-dyno.html">
@@ -20,14 +20,33 @@
 <main>
     <header class="page-header dyno-intro">
         <p class="page-kicker">CanDisp 52</p>
-        <h1>CanDisp Street Dyno</h1>
+        <h1>CanDisp Street Dyno – Leistungsmessung ohne Rollenprüfstand</h1>
         <p class="page-lead">
-            Zeichne einen Beschleunigungslauf in einem festen Gang auf. CanDisp schätzt aus dem
-            Drehzahlverlauf und deinen Fahrzeugdaten Leistung und Drehmoment. Im Browser kannst
-            du die Kurven auswerten und mehrere Läufe vergleichen.
+            Beschleunigungsläufe aufzeichnen und daraus Leistung und Drehmoment berechnen:
+            Die Road-Dyno-Funktion von CanDisp schätzt die Werte aus dem Drehzahlverlauf in
+            einem festen Gang und deinen Fahrzeugdaten. Im Browser kannst du Leistungs- und
+            Drehmomentkurven auswerten und Veränderungen am Fahrzeug vergleichen.
         </p>
         <a class="button-primary" href="#vergleich">Saab-Vergleich ansehen</a>
     </header>
+
+    <section aria-labelledby="road-dyno-titel">
+        <h2 id="road-dyno-titel">Wie funktioniert ein Road Dyno?</h2>
+        <p>
+            Ein Road Dyno ermittelt die Leistung aus einem Beschleunigungslauf des Fahrzeugs.
+            CanDisp zeichnet dazu die Motordrehzahl über der Zeit auf. Mit den Übersetzungsdaten
+            im Fahrzeugprofil lässt sich daraus die Beschleunigung ableiten. Zusammen mit den
+            Fahrzeugdaten, insbesondere dem Fahrzeuggewicht, entstehen geschätzte Leistungs-
+            und Drehmomentkurven.
+        </p>
+        <p>
+            So lässt sich Leistung aus Beschleunigung berechnen, ohne das Fahrzeug auf einen
+            Rollenprüfstand zu stellen. Die Ergebnisse hängen von den eingegebenen Daten und
+            den Bedingungen des Laufs ab: Fahrzeuggewicht und Beladung, Steigung, Wind und
+            Radschlupf können die Auswertung beeinflussen. Die berechneten Werte sind eine
+            Schätzung und kein Ersatz für eine professionelle Prüfstandsmessung.
+        </p>
+    </section>
 
     <section aria-labelledby="aufzeichnung-titel">
         <h2 id="aufzeichnung-titel">So läuft die Aufzeichnung</h2>
@@ -71,15 +90,21 @@
     <section id="vergleich" class="dyno-comparison" aria-labelledby="vergleich-titel">
         <div>
             <p class="page-kicker">Auswertung im Browser</p>
-            <h2 id="vergleich-titel">Zwei Saab-Läufe im Vergleich</h2>
+            <h2 id="vergleich-titel">Tuning vorher/nachher vergleichen</h2>
             <p>
-                Beide Läufe liegen auf derselben Drehzahlachse. So lassen sich Leistung und
+                Das Beispiel zeigt zwei Saab-Läufe auf derselben Drehzahlachse. So lassen sich Leistung und
                 Drehmoment bei gleicher Motordrehzahl vergleichen.
             </p>
             <p>
                 Im Menü <strong>Show Dyno Curves</strong> kannst du bis zu vier gespeicherte Läufe
                 gemeinsam anzeigen. Aufgezeichnete CAN-Werte wie Lambda oder Saugrohrdruck
                 lassen sich als zusätzliche Kurven einblenden.
+            </p>
+            <p>
+                Für einen aussagekräftigen Vorher-Nachher-Vergleich sollten Gang, Fahrzeugprofil,
+                Beladung und Streckenbedingungen möglichst gleich bleiben. Mehrere
+                Vergleichsläufe helfen, die Streuung einzuschätzen und Änderungen nach einem
+                Tuning besser einzuordnen.
             </p>
         </div>
         <figure>

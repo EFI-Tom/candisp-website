@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Record acceleration runs with CanDisp Street Dyno, estimate power and torque, and compare saved runs in your browser.">
-    <title>Street Dyno - CanDisp</title>
+    <meta name="description" content="CanDisp Street Dyno: an on-road dyno for estimating horsepower and torque from acceleration. Compare power curves and before-and-after tuning runs in your browser.">
+    <title>Street Dyno – On-road Power and Torque Estimates | CanDisp</title>
     <link rel="canonical" href="https://candisp.de/en/street-dyno.html">
     <link rel="alternate" hreflang="de" href="https://candisp.de/street-dyno.html">
     <link rel="alternate" hreflang="en" href="https://candisp.de/en/street-dyno.html">
@@ -20,14 +20,31 @@
 <main>
     <header class="page-header dyno-intro">
         <p class="page-kicker">CanDisp 52</p>
-        <h1>CanDisp Street Dyno</h1>
+        <h1>CanDisp Street Dyno – On-road Power and Torque Estimates</h1>
         <p class="page-lead">
-            Record an acceleration run in a single gear. CanDisp estimates power and torque
-            from engine speed over time and your vehicle data. View the curves and compare
-            runs in your browser.
+            Record acceleration runs and calculate power and torque without a chassis dynamometer.
+            CanDisp's road dyno feature estimates the values from engine speed over time in a
+            single gear and your vehicle data. Analyse horsepower and torque curves and compare
+            before-and-after tuning runs in your browser.
         </p>
         <a class="button-primary" href="#comparison">View the Saab comparison</a>
     </header>
+
+    <section aria-labelledby="road-dyno-title">
+        <h2 id="road-dyno-title">How does a road dyno work?</h2>
+        <p>
+            An on-road dyno derives power from the acceleration of the vehicle. CanDisp records
+            engine RPM over time and uses the gearing data in your vehicle profile to derive
+            acceleration. Combined with your vehicle data, particularly vehicle mass, this
+            produces estimated power and torque curves.
+        </p>
+        <p>
+            This lets you calculate power from acceleration without putting the vehicle on a
+            chassis dynamometer. Results depend on the input data and run conditions: vehicle
+            mass and payload, road gradient, wind and wheel slip can affect the analysis.
+            The calculated values are estimates and do not replace a professional dyno test.
+        </p>
+    </section>
 
     <section aria-labelledby="recording-title">
         <h2 id="recording-title">How recording works</h2>
@@ -71,14 +88,19 @@
     <section id="comparison" class="dyno-comparison" aria-labelledby="comparison-title">
         <div>
             <p class="page-kicker">Browser-based analysis</p>
-            <h2 id="comparison-title">Comparing two Saab runs</h2>
+            <h2 id="comparison-title">Compare before-and-after tuning runs</h2>
             <p>
-                Both runs share the same RPM axis, so you can compare power and torque at the
+                The example shows two Saab runs sharing the same RPM axis, so you can compare power and torque at the
                 same engine speed.
             </p>
             <p>
                 Use <strong>Show Dyno Curves</strong> to display up to four saved runs together.
                 Recorded CAN channels such as lambda or manifold pressure can be shown as additional curves.
+            </p>
+            <p>
+                For a meaningful before-and-after comparison, keep the gear, vehicle profile,
+                payload and road conditions as consistent as possible. Repeated runs help you
+                assess variation and judge the effect of tuning changes.
             </p>
         </div>
         <figure>
